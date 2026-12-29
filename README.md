@@ -18,7 +18,7 @@ Based on the official `php:<version>-cli-trixie` image (Debian 13).
 
 | Contents   |                                                                               |
 | ---------- | ----------------------------------------------------------------------------- |
-| Extensions | bcmath, gd, intl, pcntl, pdo_mysql, pdo_pgsql, redis, soap, sockets, xsl, zip |
+| Extensions | bcmath, exif, gd, intl, pcntl, pdo_mysql, pdo_pgsql, redis, soap, sockets, xsl, zip |
 | Tools      | composer, curl, git, tar, unzip, xz; gcc, g++ and make from the base image    |
 | Versions   | 8.1, 8.3, 8.4, 8.5                                                            |
 | Platforms  | linux/amd64 and linux/arm64; Docker picks the right one                       |
@@ -200,7 +200,7 @@ These are not in the repository, so check them when something stops working:
 
 Dependabot checks every month for new versions of the GitHub Actions (pinned to
 commit hashes in the workflow) and of `mlocati/php-extension-installer`
-(pinned to version 2.13.2 in the Dockerfile).
+(pinned to version 2.13.4 in the Dockerfile).
 
 ### Adding or removing a PHP version or extension
 

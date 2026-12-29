@@ -14,7 +14,7 @@ ARG NODE_VERSION=lts
 # Node image into the PHP image and relies on that image's system libraries.
 ARG DEBIAN=trixie
 
-FROM mlocati/php-extension-installer:2.13.2 AS installer
+FROM mlocati/php-extension-installer:2.13.4 AS installer
 
 FROM node:${NODE_VERSION}-${DEBIAN}-slim AS node
 
@@ -27,7 +27,7 @@ COPY --from=installer /usr/bin/install-php-extensions /usr/local/bin/
 RUN apt-get update \
     && apt-get upgrade -y \
     && apt-get install -y --no-install-recommends git unzip \
-    && install-php-extensions bcmath gd intl pcntl pdo_mysql pdo_pgsql redis soap sockets xsl zip @composer \
+    && install-php-extensions bcmath exif gd intl pcntl pdo_mysql pdo_pgsql redis soap sockets xsl zip @composer \
     && rm -rf /var/lib/apt/lists/*
 
 ENV COMPOSER_ALLOW_SUPERUSER=1
