@@ -18,7 +18,7 @@ Based on the official `php:<version>-cli-trixie` image (Debian 13).
 
 | Contents   |                                                                               |
 | ---------- | ----------------------------------------------------------------------------- |
-| Extensions | bcmath, gd, intl, pcntl, pdo_mysql, pdo_pgsql, redis, soap, sockets, xsl, zip |
+| Extensions | bcmath, exif, gd, intl, pcntl, pdo_mysql, pdo_pgsql, redis, soap, sockets, xsl, zip |
 | Tools      | composer, curl, git, tar, unzip, xz; gcc, g++ and make from the base image    |
 | Versions   | 8.1, 8.3, 8.4, 8.5                                                            |
 | Platforms  | linux/amd64 and linux/arm64; Docker picks the right one                       |

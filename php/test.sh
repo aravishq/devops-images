@@ -26,7 +26,7 @@ docker run --rm "$image" sh -ec '
     test -s /etc/ssl/certs/ca-certificates.crt || { echo "FAIL CA certificates missing"; exit 1; }
     echo "ok   CA certificates present"
 
-    for ext in bcmath gd intl pcntl pdo_mysql pdo_pgsql redis soap sockets xsl zip; do
+    for ext in bcmath exif gd intl pcntl pdo_mysql pdo_pgsql redis soap sockets xsl zip; do
         php -r "exit(extension_loaded(\"$ext\") ? 0 : 1);" || { echo "FAIL extension missing: $ext"; exit 1; }
     done
     echo "ok   all extensions present"
