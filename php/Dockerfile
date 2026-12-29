@@ -14,7 +14,7 @@ ARG NODE_VERSION=lts
 # Node image into the PHP image and relies on that image's system libraries.
 ARG DEBIAN=trixie
 
-FROM mlocati/php-extension-installer:2.13.2 AS installer
+FROM mlocati/php-extension-installer:2.13.4 AS installer
 
 FROM node:${NODE_VERSION}-${DEBIAN}-slim AS node
 

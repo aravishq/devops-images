@@ -200,7 +200,7 @@ These are not in the repository, so check them when something stops working:
 
 Dependabot checks every month for new versions of the GitHub Actions (pinned to
 commit hashes in the workflow) and of `mlocati/php-extension-installer`
-(pinned to version 2.13.2 in the Dockerfile).
+(pinned to version 2.13.4 in the Dockerfile).
 
 ### Adding or removing a PHP version or extension
 
